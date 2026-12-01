@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
-//The program will execute for all figures divisbile by 3 of n-number by converting the figures in 9-them and put it in z-number that will be shown.
+//Programul va procesa toate cifrele numărului n care sunt divizibile cu 3, transformându-le în cifra 9 și stocând rezultatul în numărul z, care va fi apoi afișat.
 int main() {
     int n;
     cout<<"Enter number n";
