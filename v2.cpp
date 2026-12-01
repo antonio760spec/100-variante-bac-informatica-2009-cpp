@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
-//You input a sequence of numbers and the program will show the last figure of the greater number (comparing them in consecutive order)
+//Introduci o secvență de numere, iar programul va afișa ultima cifră a numărului mai mare (comparându-le în ordine consecutivă)
 int main() {
     int x;
     cin >> x;
