@@ -1,8 +1,8 @@
 #include <iostream>
 using namespace std;
-/* This program Tracks consecutive differences in a sequence. 
-It prints the last digit of the previous number if the growth exceeds a threshold 'z',
-otherwise it prints the last digit of the current number.*/
+/* Acest program urmărește diferențele consecutive într-o secvență. 
+Afișează ultima cifră a numărului anterior dacă creșterea depășește un prag „z”; 
+în caz contrar, afișează ultima cifră a numărului curent. */
 int main() {
     int x,z,y;
     cin >> z;
